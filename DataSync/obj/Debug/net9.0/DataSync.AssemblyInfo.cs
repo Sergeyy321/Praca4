@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DataSync")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+142455e73cf41f71a94d5c4c14ccc51a614a48bf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+865804c27207420e5f25a3507e7f31e697980796")]
 [assembly: System.Reflection.AssemblyProductAttribute("DataSync")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DataSync")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
