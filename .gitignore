@@ -1,0 +1,45 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# ASP.NET
+appsettings*.json
+secrets.json
+
+# Logs
+*.log
+
+# User-specific
+*.pem
+
+# OneDrive temp
+~$*
+
+# Local DB
+*.mdf
+*.ldf
+
+# Others
+*.vsix
+
